@@ -3,7 +3,7 @@ import { GoogleGenAI } from "@google/genai";
 const MODEL_NAME = "gemini-3.1-flash-lite-preview";
 
 export const getGeminiResponse = async (prompt: string, context?: string) => {
-  const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+  const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY });
   
   const systemInstruction = `
     You are a finance education assistant specializing in Indian stock market trading charges and taxation.
