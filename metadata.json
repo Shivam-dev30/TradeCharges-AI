@@ -1,0 +1,7 @@
+{
+  "name": "TradeCharges AI",
+  "description": "An AI-powered assistant for Indian stock market traders to calculate charges, taxes, and net profits with ease.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

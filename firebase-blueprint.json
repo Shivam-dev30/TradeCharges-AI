@@ -1,0 +1,44 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "Stores user preferences and basic info.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "taxRegime": { "type": "string", "enum": ["old", "new"] },
+        "annualSalary": { "type": "number" }
+      },
+      "required": ["uid", "email"]
+    },
+    "TradeCalculation": {
+      "title": "Trade Calculation",
+      "description": "Stores history of calculations performed by the user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "segment": { "type": "string", "enum": ["delivery", "intraday", "fno_futures", "fno_options", "commodity_futures", "commodity_options"] },
+        "buyPrice": { "type": "number" },
+        "sellPrice": { "type": "number" },
+        "quantity": { "type": "number" },
+        "charges": { "type": "object" },
+        "netProfit": { "type": "number" },
+        "timestamp": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "segment", "buyPrice", "sellPrice", "quantity"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "User profile documents."
+    },
+    "users/{userId}/calculations/{calcId}": {
+      "schema": "TradeCalculation",
+      "description": "History of trade calculations for a specific user."
+    }
+  }
+}

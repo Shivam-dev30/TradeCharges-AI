@@ -1,0 +1,41 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    // Collection: users
+    // Fields: uid, email, displayName, createdAt, taxRegime, annualSalary
+    //
+    // Collection: users/{userId}/calculations
+    // Fields: userId, segment, buyPrice, sellPrice, quantity, charges, netProfit, timestamp
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isValidUser(data) {
+      return data.keys().hasAll(['uid', 'email']) &&
+             data.uid is string &&
+             data.email is string;
+    }
+
+    function isValidCalculation(data) {
+      return data.keys().hasAll(['userId', 'segment', 'buyPrice', 'sellPrice', 'quantity']) &&
+             data.userId == request.auth.uid;
+    }
+
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+      
+      match /calculations/{calcId} {
+        allow read, write: if isOwner(userId);
+      }
+    }
+  }
+}
