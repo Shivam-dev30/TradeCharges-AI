@@ -1,0 +1,74 @@
+[
+  {
+    "id": "tax_classification_overview",
+    "category": "Tax Classification",
+    "title": "Classification of Stock Market Income: Investor vs. Trader",
+    "content": "In India, income from stock market activities is classified either as Capital Gains (for investors) or Business Income (for traders). This classification depends on your intent, transaction frequency, volume, and holding period. Once classified, you must maintain consistency in subsequent years. Investors report under Capital Gains (using ITR-2 or ITR-3 if they have other business income), whereas active traders (intraday and F&O) must report under Business Income (using ITR-3)."
+  },
+  {
+    "id": "capital_gains_stcg",
+    "category": "Capital Gains",
+    "title": "Short-Term Capital Gains (STCG) on Equity",
+    "content": "Short-Term Capital Gains (STCG) apply to listed equity shares and equity-oriented mutual funds held for 12 months or less before selling. Following the Union Budget 2024 updates, STCG is taxed at a flat rate of 20% (increased from the previous 15%). Surcharges and a 4% health and education cess are added to this tax. Short-term capital losses can be set off against both short-term and long-term capital gains, and can be carried forward for up to 8 assessment years."
+  },
+  {
+    "id": "capital_gains_ltcg",
+    "category": "Capital Gains",
+    "title": "Long-Term Capital Gains (LTCG) on Equity",
+    "content": "Long-Term Capital Gains (LTCG) apply to listed equity shares and equity-oriented mutual funds held for more than 12 months. Following the Union Budget 2024 updates, LTCG is taxed at a flat rate of 12.5% (increased from the previous 10%). Surcharges and a 4% health and education cess apply. There is an annual exemption limit of ₹1.25 Lakh (increased from ₹1 Lakh) on the aggregate LTCG in a financial year; tax is only paid on gains exceeding this limit. Indexation benefits are not available for listed equities."
+  },
+  {
+    "id": "intraday_speculative_business",
+    "category": "Business Income",
+    "title": "Intraday Equity Trading (Speculative Business Income)",
+    "content": "Income from intraday equity trading (buying and selling shares on the same day without taking delivery) is classified as Speculative Business Income under Section 43(5) of the Income Tax Act. It is taxed at your individual income tax slab rates (up to 30% plus cess/surcharges). Speculative business losses can only be set off against speculative business profits; they cannot be set off against salary or other business incomes. Unabsorbed speculative losses can be carried forward for a maximum of 4 assessment years."
+  },
+  {
+    "id": "fo_non_speculative_business",
+    "category": "Business Income",
+    "title": "Futures & Options (F&O) Trading (Non-Speculative Business Income)",
+    "content": "Income from trading derivatives, including Futures & Options (F&O) on equities, commodities, and currencies, is classified as Non-Speculative Business Income. It is taxed at your applicable income tax slab rates. Unlike speculative income, F&O losses can be set off against any other business income, capital gains, or rental income in the same financial year (except Salary income). Unabsorbed non-speculative business losses can be carried forward for up to 8 assessment years."
+  },
+  {
+    "id": "claimable_business_expenses",
+    "category": "Business Income",
+    "title": "Claiming Expenses for F&O and Intraday Trading",
+    "content": "Traders reporting stock market activity as Business Income (F&O and intraday) can deduct business-related expenses to reduce their taxable income. Claimable expenses include: brokerage, exchange transaction charges, SEBI turnover fees, GST, stamp duty, internet/telephone bills, electricity bills (pro-rata for home office), subscription to financial newspapers/charts, advisory/consultancy fees, depreciation on assets like laptops/computers, office rent, and salaries paid to assistants. Note that STT (Securities Transaction Tax) is deductible as a business expense for traders, whereas investors cannot claim STT as an expense or cost of acquisition under Capital Gains."
+  },
+  {
+    "id": "trading_turnover_calculation",
+    "category": "Tax Audit",
+    "title": "Calculation of Trading Turnover for Tax Audit",
+    "content": "For stock market traders, 'turnover' determines whether a tax audit is required. The turnover is NOT the total value of buy/sell transactions. Instead, for F&O, turnover is the sum of absolute profits and absolute losses from all transactions (e.g., if trade A has a profit of ₹10,000 and trade B has a loss of -₹15,000, the F&O turnover is ₹25,000), plus premium received on sale of options. For intraday equity, turnover is also the sum of absolute profits and absolute losses. For delivery trades (if treated as business), the total sale value is the turnover."
+  },
+  {
+    "id": "tax_audit_requirements",
+    "category": "Tax Audit",
+    "title": "Tax Audit Thresholds for Traders (Section 44AB)",
+    "content": "Under Section 44AB of the Income Tax Act, a tax audit by a Chartered Accountant (CA) is required if a trader's annual trading turnover exceeds ₹10 Crore, provided that at least 95% of all receipts and payments are digital (which is standard for stock traders using online brokers). If digital transactions are less than 95%, the audit limit is ₹2 Crore. An audit is also required if a trader declares profits lower than the presumptive rate of 6% under Section 44AD, and their total income exceeds the basic exemption limit."
+  },
+  {
+    "id": "itr_forms_for_traders",
+    "category": "Tax Filing",
+    "title": "Choosing the Right ITR Form: ITR-2 vs ITR-3",
+    "content": "Choosing the correct Income Tax Return (ITR) form is critical: 1. ITR-2 is for investors who have capital gains (STCG or LTCG) from delivery equity shares or mutual funds, and do not have any business income. 2. ITR-3 is mandatory for traders who have business income from intraday equity or F&O trading. Filing the wrong ITR form can lead to notices from the Income Tax Department for underreporting or incorrect classification."
+  },
+  {
+    "id": "advance_tax_for_traders",
+    "category": "Tax Filing",
+    "title": "Advance Tax Liabilities for Traders",
+    "content": "Every individual whose estimated tax liability for a financial year exceeds ₹10,000 is required to pay Advance Tax. This applies to stock traders since tax is not deducted at source (TDS) on trading profits. Advance tax must be paid in four installments: 15% by June 15, 45% by September 15, 75% by December 15, and 100% by March 15. Failure to pay advance tax or delayed payments attracts interest under Section 234B (1% per month on shortfall) and Section 234C (1% per month on deferred installments)."
+  },
+  {
+    "id": "stt_rates_derivatives",
+    "category": "Trading Charges",
+    "title": "Securities Transaction Tax (STT) Rates in India (2026)",
+    "content": "Securities Transaction Tax (STT) is levied on transactions in the stock market. Effective April 1, 2026, the STT rates on derivatives (F&O) were updated to: 1. Futures: 0.05% of the traded price on the sell side. 2. Options: 0.15% of the option premium on the sell side. 3. Options (exercised): 0.15% of the settlement price on the buy side. For delivery equity, STT is 0.1% on both buy and sell sides. For intraday equity, STT is 0.025% on the sell side."
+  },
+  {
+    "id": "gst_stamp_duty_other_charges",
+    "category": "Trading Charges",
+    "title": "Other Trading Charges: GST, Stamp Duty, and SEBI Charges",
+    "content": "In addition to brokerage and STT, traders must pay: 1. Goods and Services Tax (GST) at 18%, which is calculated on the sum of brokerage fees, exchange transaction charges, and SEBI turnover fees. 2. Stamp Duty, levied by the central government, which is 0.015% on buy transactions for delivery equity, 0.003% on buy transactions for intraday equity, and 0.002% on buy transactions for F&O. 3. SEBI Turnover Fee, which is ₹10 per crore (0.0001% of turnover) for equity and ₹1 per crore (0.00001% of turnover) for F&O."
+  }
+]
